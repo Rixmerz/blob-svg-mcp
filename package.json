@@ -1,0 +1,25 @@
+{
+  "name": "blob-svg-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for generating blob-shaped SVGs",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "blob-svg-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "dev": "tsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "svg", "blob", "generative", "shapes"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.4.5",
+    "typescript": "^5.1.6"
+  }
+}
